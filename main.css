@@ -1,0 +1,57 @@
+.Align h1 {
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 42px;
+    margin-top: 100px;
+}
+
+.Align label{
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-size: 23px;
+}
+
+.Align input{
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-size: 23px;
+}
+
+.Align button{
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-size: 23px;
+    margin: 10px 0;
+    padding: 2px 30px;
+
+}
+
+.Align{
+    text-align: center;
+}
+
+.Align button:hover{
+    background-color: #f1f1f1;
+    color: #000;
+}
+
+.Align p{
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 13px;
+    background-color: rgb(218, 25, 25);
+    display: inline-block;
+    padding: 10px;
+    color: #f1f1f1;
+    border-radius: 10px;
+    display: none;
+}
+
+.Align .sucess{
+    background-color: rgb(25, 218, 25);
+    margin-top: 10px;
+    display: none;
+}

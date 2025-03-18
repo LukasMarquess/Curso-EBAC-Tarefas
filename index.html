@@ -3,28 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro</title>
+    <link rel="stylesheet" href="./main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Arimo:wght@400..700&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+    <title>Formulário</title>
 </head>
 <body>
+
     <header>
-        <h1>Formulário de Cadastro</h1>
+        <div class = "Align">
+            <h1>Preencha abaixo:</h1>
+        </div>
     </header>
 
-    <main>
-        <form>
-            <label for="Nome">Nome:</label>
-            <input type="text" name="nome" id="Nome">
-            <br />
-            <label for="Email">E-mail:</label>
-            <input type="email" name="email" id="Email">
-            <br />
-            <label for="Senha">Senha:</label>
-            <input type="password" name="senha" id="Senha">
-            <br />
-            <button type="submit">
-                Cadastrar
-            </button>  
-        </form>
-    </main>
+    <form>
+        <div class = "Align">
+            <label for="Campo A">Campo A:</label>
+            <input type="number" id = "Campo A" name = "Campo A" required>
+            <br>
+            <p class = "erro-A">O campo A está maior que o campo B</p>
+            <br>
+            <label for="Campo B">Campo B:</label>
+            <input type="number" id = "Campo B" name = "Campo B" required>
+            <br>
+            <button type="submit">Enviar</button>
+            <br>
+            <p class ="sucess">Fórmulario enviado com sucesso!</p>
+            </div>
+    </form>
+
+    <script src = "main.js"></script>
+    
 </body>
 </html>
