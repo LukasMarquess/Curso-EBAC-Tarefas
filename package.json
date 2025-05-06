@@ -4,6 +4,7 @@
   "description": "Repositório para tarefas práticas do Curso: Desenvolvedor Full Stack Java v2 - EBAC",
   "main": "index.js",
   "scripts": {
+    "gulp": "gulp",
     "sass": "sass source/main.scss build/main.css ",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -18,6 +19,12 @@
   },
   "homepage": "https://github.com/LukasMarquess/Curso-EBAC-Tarefas#readme",
   "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-obfuscate": "^0.2.9",
+    "gulp-sass": "^6.0.1",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-uglify": "^3.0.2",
     "sass": "^1.87.0"
   }
 }
