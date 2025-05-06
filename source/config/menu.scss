@@ -1,0 +1,19 @@
+@use 'variables';
+
+li {
+    list-style: none;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu li {
+    font-weight: bold;
+    margin-left: 24px;
+}
+
+.menu li a {
+    color: variables.$W;
+    text-decoration: none;
+}
